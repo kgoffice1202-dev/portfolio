@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>김지훈 — 시딩·인플루언서 상세</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{--bg:#0a0a0a;--ink:#f3f3f1;--mute:#8d8d89;--line:#262626;--red:#ff3b2f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Pretendard,"Apple SD Gothic Neo",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}
+img,video{display:block;max-width:100%}
+.in{max-width:1280px;margin:auto;padding-inline:clamp(16px,4vw,48px)}
+section{padding-block:clamp(72px,10vw,140px);border-top:1px solid var(--line)}
+h1,h2{font-weight:800;letter-spacing:-.045em;margin:0}
+h1{font-size:clamp(44px,8.4vw,128px);line-height:1.02}
+h2{font-size:clamp(34px,5vw,72px);line-height:1.08}
+h3{font-size:20px;font-weight:700;letter-spacing:-.02em;margin:0}
+p{margin:0;max-width:60ch}
+.red{color:var(--red)}
+.mute{color:var(--mute)}
+.label{display:flex;gap:16px;font-size:13px;font-weight:600;letter-spacing:.04em;color:var(--mute);margin-bottom:28px}
+.label b{color:var(--red);font-weight:600}
+.head{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:32px;align-items:end;margin-bottom:56px}
+.head p{color:var(--mute);font-size:17px}
+/* 메뉴 */
+header{position:sticky;top:0;z-index:20;background:rgba(10,10,10,.82);backdrop-filter:blur(14px)}
+header .in{display:flex;align-items:center;height:60px;gap:28px}
+.logo{font-weight:800;font-size:17px;letter-spacing:-.03em;text-decoration:none;margin-right:auto}
+header nav{display:flex;gap:24px;overflow-x:auto}
+header nav a{font-size:14px;text-decoration:none;color:var(--mute);white-space:nowrap}
+header nav a:hover{color:var(--ink)}
+/* 첫 화면 */
+.hero{padding:clamp(56px,8vw,120px) 0 0}
+.hero .sub{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;margin-top:40px;font-size:18px;color:var(--mute)}
+.hero .sub p{max-width:46ch}
+.wall{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;margin-top:clamp(48px,6vw,88px)}
+.wall video{width:100%;aspect-ratio:9/16;object-fit:cover;background:#151515}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.figs div{padding:36px 0;border-right:1px solid var(--line);padding-left:clamp(0px,2vw,28px)}
+.figs div:first-child{padding-left:0}.figs div:last-child{border:0}
+.figs b{display:block;font-size:clamp(40px,5vw,72px);font-weight:800;letter-spacing:-.05em;line-height:1}
+.figs span{font-size:14px;color:var(--mute)}
+/* 대표 작업 */
+.case{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,6vw,96px);align-items:center;padding-block:56px;border-top:1px solid var(--line)}
+.case:first-of-type{border-top:0;padding-top:0}
+.case video{width:100%;max-width:360px;aspect-ratio:9/16;object-fit:cover;border-radius:6px;background:#151515}
+.case .no{font-size:13px;color:var(--red);font-weight:700;margin-bottom:14px}
+.case h3{font-size:clamp(26px,3vw,40px);line-height:1.2;letter-spacing:-.04em;margin-bottom:28px}
+.case dl{display:grid;grid-template-columns:72px 1fr;gap:12px 20px;margin:0 0 28px}
+.case dt{font-size:13px;color:var(--mute);padding-top:3px}
+.case dd{margin:0}
+.case .also{display:flex;gap:8px}
+.case .also button{width:64px}
+.case .also img{aspect-ratio:9/16;object-fit:cover;border-radius:4px}
+/* 필터·갤러리 */
+.tabs{display:flex;gap:24px;overflow-x:auto;margin-bottom:32px;border-bottom:1px solid var(--line)}
+.tabs button{all:unset;cursor:pointer;flex:none;font-size:15px;padding:0 0 14px;color:var(--mute);border-bottom:2px solid transparent;margin-bottom:-1px}
+.tabs button[aria-pressed=true]{color:var(--ink);border-color:var(--red)}
+.tabs button sup{font-size:11px;margin-left:3px}
+.item{all:unset;cursor:pointer;display:block}
+.item:focus-visible,.tabs button:focus-visible,a:focus-visible,.more:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.vg{display:grid;gap:28px 16px;grid-template-columns:repeat(auto-fill,minmax(180px,1fr))}
+.vg .th{overflow:hidden;border-radius:4px;background:#151515}
+.vg img{width:100%;aspect-ratio:9/16;object-fit:cover;transition:transform .5s,opacity .3s;opacity:.92}
+.item:hover img{transform:scale(1.035);opacity:1}
+.vg h3{font-size:15px;margin-top:12px}
+.vg p{font-size:13px;color:var(--mute)}
+.ig{display:grid;gap:4px;grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
+.ig img{width:100%;aspect-ratio:1;object-fit:cover;transition:transform .5s}
+.ig .item{overflow:hidden}
+.more{all:unset;cursor:pointer;display:block;margin:40px auto 0;font-size:15px;padding:12px 28px;border:1px solid var(--line);border-radius:99px}
+.more:hover{border-color:var(--ink)}
+.credit{display:flex;gap:28px;font-size:14px;color:var(--mute);margin-bottom:32px}
+.credit b{color:var(--ink);font-weight:600}
+/* 시스템 */
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--line);margin-bottom:72px}
+.steps div{padding:24px 20px 0 0}
+.steps i{font-style:normal;font-size:13px;color:var(--red);font-weight:700}
+.steps b{display:block;font-size:18px;margin:8px 0}
+.steps p{font-size:14px;color:var(--mute)}
+.pairs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px 32px}
+.pair h3{font-size:15px;color:var(--mute);font-weight:600;margin-bottom:14px}
+.pair .two2{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+.pair img{width:100%;aspect-ratio:1;object-fit:cover}
+.pair figure{margin:0}
+.pair figcaption{font-size:13px;color:var(--mute);margin-top:10px}
+.pair figure+figure figcaption{color:var(--red)}
+/* 리스트형 */
+.rows{border-top:1px solid var(--line)}
+.rows div{display:grid;grid-template-columns:80px minmax(0,1fr) minmax(0,1.4fr);gap:24px;padding:28px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.rows i{font-style:normal;font-size:13px;color:var(--red);font-weight:700}
+.rows b{font-size:clamp(20px,2.2vw,28px);letter-spacing:-.03em}
+.rows p{color:var(--mute)}
+.strip{display:grid;grid-template-columns:repeat(3,minmax(0,160px));gap:4px;margin-top:48px}
+.strip img{aspect-ratio:9/16;object-fit:cover;width:100%}
+.links{margin-top:32px;font-size:14px;color:var(--mute)}
+.links a{color:var(--ink);margin-right:20px}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,96px)}
+.about ul{margin:0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.about li{padding:16px 0;border-bottom:1px solid var(--line);color:var(--mute)}
+.about li a{color:var(--ink)}
+.tools{margin-top:32px;color:var(--mute);font-size:15px}
+.end{text-align:left}
+.end h1 a{text-decoration:none}
+.end h1 a:hover{color:var(--red)}
+footer{padding:40px 0;font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
+footer .in{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+dialog{border:0;padding:0;background:transparent;max-width:min(94vw,720px);max-height:94vh;color:#fff}
+dialog::backdrop{background:rgba(0,0,0,.92)}
+dialog video,dialog img{max-height:86vh;width:auto;margin:auto}
+dialog p{text-align:center;margin:14px auto 0;font-size:14px;color:#bbb}
+dialog button{position:fixed;top:16px;right:16px;width:44px;height:44px;border-radius:50%;border:1px solid #444;background:#000;color:#fff;font-size:20px;cursor:pointer}
+/* 확인 필요 표시 — 채운 뒤 지우기 */
+.chk{font-style:normal;color:#ffb020;border:1px dashed #ffb020;padding:0 6px;border-radius:3px;font-size:.8em;font-weight:600;letter-spacing:0}
+/* 일본사업 성과 */
+.kpi{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:72px}
+.kpi>div{padding:40px 0}
+.grow{padding-right:clamp(24px,4vw,56px)!important;border-right:1px solid var(--line)}
+.grow h3,.side h3{font-size:15px;color:var(--mute);font-weight:600}
+.bars{margin:28px 0 8px;display:grid;gap:10px}
+.bars div{display:grid;grid-template-columns:minmax(0,1fr) 110px;gap:16px;align-items:center}
+.bars span{display:block;height:44px;background:#3a3a3a}
+.bars span.on{background:var(--red)}
+.bars em{font-style:normal;font-size:14px;color:var(--mute)}
+.big{display:block;font-size:clamp(56px,8vw,120px);font-weight:800;letter-spacing:-.05em;line-height:1}
+.big small{font-size:.45em;margin-left:4px}
+.grow .big{margin:12px 0 16px}
+.side{display:grid}
+.side>div{padding:0 0 32px clamp(24px,4vw,56px)}
+.side>div+div{border-top:1px solid var(--line);padding-top:32px;padding-bottom:0}
+.side .big{font-size:clamp(48px,5.6vw,84px);margin-bottom:10px}
+.side p{font-size:14px;color:var(--mute);margin-top:4px}
+.dots{display:flex;gap:8px;margin-bottom:16px}
+.dots i{width:18px;height:18px;border-radius:50%;background:var(--ink)}
+.caps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;border-top:1px solid var(--line);padding-top:28px}
+.caps i{display:block;font-style:normal;font-size:13px;color:var(--red);font-weight:700;margin-bottom:12px}
+.caps b{display:block;font-size:20px;letter-spacing:-.03em;margin-bottom:12px}
+.caps p{font-size:14px;color:var(--mute);margin-bottom:6px}
+.meta{margin-top:48px;display:grid;gap:10px;font-size:15px}
+.meta div{display:grid;grid-template-columns:80px 1fr;gap:16px}
+.meta span{color:var(--mute)}
+.dots i.on{background:var(--red)}
+.jf{border-bottom:1px solid var(--line);margin-bottom:72px}
+.sub3{font-size:15px!important;color:var(--mute);font-weight:600;margin:0 0 20px!important}
+.jcase{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px 32px;border-top:1px solid var(--line);padding-top:28px;margin-bottom:72px}
+.jcase i{display:block;font-style:normal;font-size:13px;color:var(--red);font-weight:700;margin-bottom:10px}
+.jcase b{display:block;font-size:20px;letter-spacing:-.03em;margin-bottom:14px}
+.jcase p{font-size:14px;color:var(--mute);margin-bottom:10px}
+.jcase p span{display:block;font-size:12px;color:var(--ink);font-weight:600;margin-bottom:2px}
+.jcase p:last-child{color:var(--ink)}
+.sys{margin-bottom:8px}
+.rlink{color:var(--red);text-decoration:none;font-weight:600}.rlink:hover{text-decoration:underline}
+.line b a{text-decoration:none}.line b a:hover{color:var(--red)}
+/* 경력 */
+.line{margin:32px 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.line li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.line time{font-size:14px;color:var(--mute)}
+.line b{display:block}
+.line p{font-size:14px;color:var(--mute)}
+@media(max-width:960px){.kpi{grid-template-columns:1fr}.grow{border-right:0;padding-right:0!important}.side>div{padding-left:0}.side>div:first-child{border-top:1px solid var(--line);padding-top:32px}.caps,.jcase{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.caps,.jcase{grid-template-columns:1fr}.line li{grid-template-columns:1fr;gap:4px}.bars div{grid-template-columns:minmax(0,1fr) 86px}}
+@media(max-width:960px){.head,.case,.about{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.figs div:nth-child(2){border:0}.figs div:nth-child(3){padding-left:0}.case video{max-width:240px}.wall{grid-template-columns:repeat(3,minmax(0,1fr))}.wall video:nth-child(n+4){display:none}.rows div{grid-template-columns:48px 1fr}.rows p{grid-column:2}.pairs{grid-template-columns:1fr}}
+@media(max-width:560px){.vg{grid-template-columns:repeat(2,minmax(0,1fr))}.ig{grid-template-columns:repeat(3,minmax(0,1fr))}header nav{gap:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}img{transition:none!important}}
+
+.back{display:inline-block;margin-bottom:40px;font-size:14px;color:var(--mute);text-decoration:none}.back:hover{color:var(--ink)}
+.note2{font-size:14px;margin:-8px 0 28px}
+.sheets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 56px;border-top:1px solid var(--line);padding-top:32px;margin-bottom:24px}
+.sg h4{font-size:18px;margin:0 0 14px;letter-spacing:-.02em;display:flex;gap:10px;align-items:baseline}
+.sg h4 small{font-size:13px;color:var(--red);font-weight:700}
+.sg ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.sg li{padding:12px 0;border-bottom:1px solid var(--line)}
+.sg li a,.sg li span{font-size:15px;font-weight:600;text-decoration:none;color:var(--ink)}
+.sg li a i{font-style:normal;color:var(--red);margin-left:6px;font-size:13px}
+.sg li a:hover{color:var(--red)}
+.sg li p{font-size:13px;color:var(--mute);margin:2px 0 0}
+@media(max-width:760px){.sheets{grid-template-columns:1fr}}
+
+.blk{border-top:1px solid var(--line);padding-top:32px;margin-bottom:88px}
+.blk .bh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;margin-bottom:28px}
+.blk .bh i{font-style:normal;color:var(--red);font-size:13px;font-weight:700;display:block;margin-bottom:8px}
+.blk .bh h3{font-size:clamp(24px,2.6vw,34px);letter-spacing:-.04em}
+.blk .bh p{color:var(--mute);font-size:15px;align-self:end}
+.shots{display:grid;gap:12px}
+.shots.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.shots.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.shots.w{grid-template-columns:2fr 1fr}
+.shot{all:unset;cursor:zoom-in;display:block;background:#151515;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.shot img{width:100%;display:block}
+.shot:hover{border-color:var(--mute)}
+.shot:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.cap{font-size:13px;color:var(--mute);margin-top:8px}
+.blurnote{font-size:13px;color:var(--mute);margin:-12px 0 40px}
+dialog.lb{max-width:min(1400px,94vw);max-height:92vh;padding:0;border:0;background:transparent}
+dialog.lb::backdrop{background:rgba(0,0,0,.88)}
+dialog.lb img,dialog.lb video{max-width:100%;max-height:88vh;display:block;margin:auto}
+dialog.lb p{color:#ccc;text-align:center;font-size:14px;margin-top:10px}
+.vids{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.vids .shot{border-radius:0;border:0}
+.vids img{aspect-ratio:9/16;object-fit:cover}
+@media(max-width:900px){.blk .bh,.shots.g3,.shots.g2,.shots.w{grid-template-columns:1fr}.vids{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* 모바일 */
+.logo{flex:none;white-space:nowrap}
+.label{flex-wrap:wrap;gap:4px 14px}.label span{white-space:nowrap}
+@media(max-width:560px){header .in{gap:16px}header nav{gap:14px}section{padding-block:56px}.head{margin-bottom:32px;gap:16px}.head p{font-size:15px}.hero .sub{font-size:16px;margin-top:28px}.figs div{padding:24px 0}.figs b{font-size:36px}.big{font-size:56px}.side .big{font-size:48px}.kpi{margin-bottom:48px}.jf{margin-bottom:48px}.blk{margin-bottom:56px}.jmore .more{flex:1 1 100%;text-align:center}}
+header nav{scrollbar-width:none}header nav::-webkit-scrollbar{display:none}header nav a{flex:none}
+@media(max-width:560px){.figs{column-gap:16px}.figs div{padding-left:0!important;border-right:0}}
+.figs[style]{grid-template-columns:repeat(var(--n),minmax(0,1fr))}@media(max-width:960px){.figs[style]{grid-template-columns:repeat(2,minmax(0,1fr))}.figs[style] div{border:0;padding-left:0}}
+.th4{grid-column:2/-1;margin:6px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.th4 img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top left;border-radius:4px;display:block;background:#151515;-webkit-user-drag:none}@media(max-width:560px){.th4{grid-template-columns:repeat(2,minmax(0,1fr))}}.bnote{font-size:13px;color:var(--mute);margin:-8px 0 20px}
+</style>
+
+</head>
+<body>
+<header><div class="in">
+<a class="logo" href="index.html">김지훈</a>
+<nav><a href="index.html">포트폴리오</a><a href="index.html#seeding">시딩 요약</a><a href="japan.html">일본사업</a><a href="resume.html">이력서</a></nav>
+</div></header>
+<section style="border-top:0"><div class="in">
+<a class="back" href="index.html#seeding">← 포트폴리오로 돌아가기</a>
+<div class="label"><b>07</b><span>시딩 · 인플루언서 · 상세</span><span>2026.10 — 지금</span></div>
+<div class="head"><h2>찾고, 맡기고,<br><span class="red">광고로</span> 한 번 더.</h2><p>후보 발굴부터 협상, 가이드, 광고 재활용까지 처음부터 끝까지 맡았습니다.</p></div>
+<div class="figs" style="--n:1">
+<div><b>500건</b><span>개인 시딩 · 한 달</span></div>
+</div>
+<p class="bnote" style="margin:56px 0 0">회사 내부 자료라 화면은 흐리게 처리했습니다.</p>
+<div class="rows" style="margin:16px 0 88px">
+<div><i>01</i><b>발굴·선정</b><p>후보를 넓게 모으고, 팀이 함께 기준을 맞춰 최종 크리에이터를 골랐습니다.</p><figure class="th4"><img src="seed/b_vote.jpg" alt="" loading="lazy"></figure></div>
+<div><i>02</i><b>단가·조건</b><p>업체 견적과 직접 견적을 비교해 조건을 협상했습니다.</p><figure class="th4"><img src="seed/b_quote.jpg" alt="" loading="lazy"></figure></div>
+<div><i>03</i><b>가이드</b><p>원하는 장면과 꼭 필요한 조건을 정리한 촬영 가이드를 직접 만들어 전달했습니다.</p><figure class="th4"><img src="seed/b_guide-01.jpg" alt="" loading="lazy"><img src="seed/b_guide-04.jpg" alt="" loading="lazy"><img src="seed/b_guide-06.jpg" alt="" loading="lazy"><img src="seed/b_form.jpg" alt="" loading="lazy"></figure></div>
+<div><i>04</i><b>관리·보고</b><p>업로드와 광고 활용 현황을 추적하고 결과를 대표에게 보고했습니다.</p><figure class="th4"><img src="seed/b_partner.jpg" alt="" loading="lazy"><img src="seed/b_revise.jpg" alt="" loading="lazy"><img src="seed/b_report-01.jpg" alt="" loading="lazy"><img src="seed/b_report-02.jpg" alt="" loading="lazy"></figure></div>
+<div><i>05</i><b>광고로 재활용</b><p>받은 영상을 광고용으로 다시 편집해 파트너십 광고로 집행했습니다.</p></div>
+</div>
+
+<div class="blk"><div class="bh"><div><i>결과물</i><h3>받은 영상과 광고 재편집</h3></div><p>유가 시딩 글로브 3편, 직접 진행 3편, 광고 재편집 1편.</p></div>
+<div class="vids"><button class="shot" data-v="media/s01.mp4" data-t="유가 시딩 글로브 1"><img src="media/s01.jpg" alt="유가 시딩 글로브 1" loading="lazy"></button><button class="shot" data-v="media/s02.mp4" data-t="유가 시딩 글로브 2"><img src="media/s02.jpg" alt="유가 시딩 글로브 2" loading="lazy"></button><button class="shot" data-v="media/s03.mp4" data-t="유가 시딩 글로브 3"><img src="media/s03.jpg" alt="유가 시딩 글로브 3" loading="lazy"></button><button class="shot" data-v="media/s04.mp4" data-t="유가 시딩 1"><img src="media/s04.jpg" alt="유가 시딩 1" loading="lazy"></button><button class="shot" data-v="media/s05.mp4" data-t="유가 시딩 2"><img src="media/s05.jpg" alt="유가 시딩 2" loading="lazy"></button><button class="shot" data-v="media/s06.mp4" data-t="유가 시딩 3"><img src="media/s06.jpg" alt="유가 시딩 3" loading="lazy"></button><button class="shot" data-v="media/c06.mp4" data-t="유가 시딩 광고 재편집"><img src="media/c06.jpg" alt="유가 시딩 광고 재편집" loading="lazy"></button></div></div>
+</div></section>
+<footer><div class="in"><span>© 2026 김지훈</span><a href="index.html">포트폴리오</a></div></footer>
+<dialog class="lb" id="lb"><div id="lbb"></div></dialog>
+<script>
+const lb=document.getElementById('lb'),b=document.getElementById('lbb');
+document.addEventListener('click',e=>{const s=e.target.closest('.shot');if(s){b.innerHTML=(s.dataset.v?`<video src="${s.dataset.v}" controls autoplay playsinline></video>`:`<img src="${s.dataset.src}" alt="">`)+`<p>${s.dataset.t}</p>`;lb.showModal();return}if(e.target===lb||e.target.tagName==='IMG'&&lb.open)lb.close()});
+lb.addEventListener('close',()=>b.innerHTML='');
+</script>
+</body>
+</html>
