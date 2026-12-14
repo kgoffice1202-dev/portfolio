@@ -14,6 +14,7 @@ a{color:inherit}
 .in{max-width:920px;margin:auto;padding-inline:clamp(20px,5vw,48px)}
 .chk{color:#c25a00;border-bottom:1px dashed #c25a00;font-size:.9em}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+body{word-break:keep-all;overflow-wrap:break-word}
 </style>
 </head>
 <body>
@@ -75,7 +76,7 @@ section+section{margin-top:clamp(48px,7vw,72px)}
 .row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 32px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
 
 .row>div:first-child{color:var(--mute);font-size:14px;font-variant-numeric:tabular-nums;padding-top:1px}
-.row small{color:var(--mute);font-size:13px}
+.row small{color:var(--mute);font-size:13px}.row small.d{display:block;margin-top:4px;font-size:14px}.row .ln{display:block}.row .ln+.ln{margin-top:6px}
 .tools{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
 .tools h4{font-size:14px;margin:0 0 10px}
 .tools p{margin:0;display:flex;flex-wrap:wrap;gap:6px}
@@ -111,7 +112,7 @@ section+section{margin-top:clamp(48px,7vw,72px)}
 <p class="sub">5인 팀: 팀장 · MD 2 · 마케터 2 · TEABLESS·Dr.BIO</p>
 <ul>
 <li>입사 2개월 만에 팀장 선임, TEABLESS·Dr.BIO 일본 사업 운영</li>
-<li>월 이커머스 매출 약 2,000만 원 → 약 1억 5천만 원 규모, <b>약 7.5배</b> (2024.12 입사 시점 대비) <span class="chk">1억 5천만 원 도달 시점</span></li>
+<li>월 이커머스 매출 약 2,000만 원 → 약 1억 5천만 원 규모, <b>약 7.5배</b> (2024.12 입사 → 2026.03 달성)</li>
 <li>Qoo10 Japan · Amazon Japan · TikTok Shop Japan · LINE Gift 운영, TikTok Shop 직접 운영(상품·크리에이터·소재·광고·정산)</li>
 <li>시딩 프로세스 시트화로 업로드율 <b>60% → 95%</b> 수준 <span class="chk">측정 기간</span>, 주 최대 약 400건(월 최대 약 2,000건)</li>
 <li>TikTok 광고 소재 테스트 체계와 ROI 구간별 증액 규칙 설계, 채널별 ROAS 기반 예산 재배분</li>
@@ -147,14 +148,14 @@ section+section{margin-top:clamp(48px,7vw,72px)}
 
 <section>
 <h2>학력</h2>
-<div class="row"><div>2020.03 – 2022.02</div><div>한국폴리텍대학 항공캠퍼스 · 항공정비 · 졸업 <small>학점 4.37/4.5</small></div></div>
-<div class="row"><div>2010.03 – 2016.03</div><div>추계예술대학교 · 국악기악 · 졸업 <small>학점 4.27/4.5 · 전과목 수석상 4회 · 전공실기 수석상 3회 · 졸업 실기 우수상</small></div></div>
+<div class="row"><div>2020.03 – 2022.02</div><div>한국폴리텍대학 항공캠퍼스 · 항공정비 · 졸업<small class="d">학점 4.37/4.5</small></div></div>
+<div class="row"><div>2010.03 – 2016.03</div><div>추계예술대학교 · 국악기악 · 졸업<small class="d">학점 4.27/4.5</small><small class="d">전과목 수석상 4회 · 전공실기 수석상 3회 · 졸업 실기 우수상</small></div></div>
 </section>
 
 <section>
 <h2>자격·어학</h2>
 <div class="row"><div>어학</div><div>JLPT N1 <small>2024.08</small></div></div>
-<div class="row"><div>자격증</div><div>한국어교원 2급 <small>2023.10, 국립국어원</small> · 항공산업기사 <small>2021.06</small> · 실기교사(음악) 교원자격 <small>2016.02</small> · 국외여행인솔자 <small>2023.03</small></div></div>
+<div class="row"><div>자격증</div><div><span class="ln">한국어교원 2급 <small>2023.10 · 국립국어원</small></span><span class="ln">국외여행인솔자 <small>2023.03</small></span><span class="ln">항공산업기사 <small>2021.06</small></span><span class="ln">실기교사(음악) 교원자격 <small>2016.02</small></span></div></div>
 </section>
 
 <section>
