@@ -222,7 +222,7 @@ header nav{scrollbar-width:none}header nav::-webkit-scrollbar{display:none}heade
 .th4{grid-column:2/-1;margin:6px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.th4 img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top left;border-radius:4px;display:block;background:#151515;-webkit-user-drag:none}@media(max-width:560px){.th4{grid-template-columns:repeat(2,minmax(0,1fr))}}.bnote{font-size:13px;color:var(--mute);margin:-8px 0 20px}
 body{word-break:keep-all;overflow-wrap:break-word}
 /* 페이지 이동 */
-.pnav{display:flex;align-items:center;gap:12px;height:60px}
+.pnav{display:flex;align-items:center;gap:12px;height:60px;flex:1;width:100%}
 .pnav .home{flex:none;display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:700;color:#f3f3f1;text-decoration:none;border:1px solid #3a3a3a;border-radius:99px;padding:7px 14px 7px 12px;margin-right:auto}
 .pnav .home:hover{border-color:#f3f3f1}
 .pnav .tabs2{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
@@ -235,11 +235,11 @@ body{word-break:keep-all;overflow-wrap:break-word}
 .crumb a:hover{color:var(--ink)}
 .crumb b{color:var(--ink);font-weight:600}
 .pager{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:80px}
-.pager a{display:block;padding:20px 22px;border:1px solid var(--line);border-radius:14px;text-decoration:none;color:inherit}
+.pager a{display:block;text-align:center;padding:20px 22px;border:1px solid var(--line);border-radius:14px;text-decoration:none;color:inherit}
 .pager a:hover{border-color:currentColor}
 .pager small{display:block;font-size:13px;color:var(--mute);margin-bottom:6px}
 .pager b{font-size:18px;letter-spacing:-.02em}
-.pager .nx{text-align:right;background:var(--red);border-color:var(--red);color:#fff}
+.pager .nx{background:var(--red);border-color:var(--red);color:#fff}
 .pager .nx small{color:rgba(255,255,255,.85)}
 @media(max-width:560px){.pnav{gap:8px}.pnav .home{padding:6px 12px 6px 10px;font-size:13px}.pnav .tabs2 a{font-size:13px;padding:6px 9px}.pager{grid-template-columns:1fr}.pager .nx{order:-1}}
 </style>
@@ -265,8 +265,8 @@ body{word-break:keep-all;overflow-wrap:break-word}
 
 <div class="blk"><div class="bh"><div><i>결과물</i><h3>받은 영상과 광고 재편집</h3></div><p>유가 시딩 대행사 3편, 직접 진행 3편, 광고 재편집 1편.</p></div>
 <div class="vids"><button class="shot" data-v="media/s01.mp4" data-t="유가 시딩 대행사 1"><img src="media/s01.jpg" alt="유가 시딩 대행사 1" loading="lazy"></button><button class="shot" data-v="media/s02.mp4" data-t="유가 시딩 대행사 2"><img src="media/s02.jpg" alt="유가 시딩 대행사 2" loading="lazy"></button><button class="shot" data-v="media/s03.mp4" data-t="유가 시딩 대행사 3"><img src="media/s03.jpg" alt="유가 시딩 대행사 3" loading="lazy"></button><button class="shot" data-v="media/s04.mp4" data-t="유가 시딩 1"><img src="media/s04.jpg" alt="유가 시딩 1" loading="lazy"></button><button class="shot" data-v="media/s05.mp4" data-t="유가 시딩 2"><img src="media/s05.jpg" alt="유가 시딩 2" loading="lazy"></button><button class="shot" data-v="media/s06.mp4" data-t="유가 시딩 3"><img src="media/s06.jpg" alt="유가 시딩 3" loading="lazy"></button><button class="shot" data-v="media/c06.mp4" data-t="유가 시딩 광고 재편집"><img src="media/c06.jpg" alt="유가 시딩 광고 재편집" loading="lazy"></button></div></div>
-</div><nav class="pager" aria-label="다음 페이지"><a href="index.html#seeding"><small>← 돌아가기</small><b>메인 · 시딩</b></a><a class="nx" href="resume.html"><small>다음 페이지 →</small><b>이력서</b></a></nav>
-</section>
+<nav class="pager" aria-label="다음 페이지"><a href="index.html#seeding"><small>← 돌아가기</small><b>메인 · 시딩</b></a><a class="nx" href="resume.html"><small>다음 페이지 →</small><b>이력서</b></a></nav>
+</div></section>
 <footer><div class="in"><span>© 2026 김지훈</span><a href="index.html">← 메인으로</a></div></footer>
 <dialog class="lb" id="lb"><div id="lbb"></div></dialog>
 <script>
