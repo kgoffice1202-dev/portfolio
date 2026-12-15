@@ -25,6 +25,28 @@ a{color:inherit}
 .chk{color:#c25a00;border-bottom:1px dashed #c25a00;font-size:.9em}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 body{word-break:keep-all;overflow-wrap:break-word}
+/* 페이지 이동 */
+.pnav{display:flex;align-items:center;gap:12px;height:60px}
+.pnav .home{flex:none;display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:700;color:#f3f3f1;text-decoration:none;border:1px solid #3a3a3a;border-radius:99px;padding:7px 14px 7px 12px;margin-right:auto}
+.pnav .home:hover{border-color:#f3f3f1}
+.pnav .tabs2{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.pnav .tabs2::-webkit-scrollbar{display:none}
+.pnav .tabs2 a{flex:none;font-size:14px;color:#8d8d89;text-decoration:none;padding:7px 12px;border-radius:99px;font-weight:500}
+.pnav .tabs2 a:hover{color:#f3f3f1}
+.pnav .tabs2 a[aria-current]{color:#0a0a0a;background:#f3f3f1;font-weight:700}
+.top .pnav .tabs2 a{color:#8d8d89;font-weight:500;margin:0}.top .pnav .tabs2 a:hover{color:#f3f3f1}.top .pnav .tabs2 a[aria-current]{color:#0a0a0a;font-weight:700}
+.crumb{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--mute);margin-bottom:40px}
+.crumb a{color:var(--mute);text-decoration:none;border-bottom:1px solid currentColor}
+.crumb a:hover{color:var(--ink)}
+.crumb b{color:var(--ink);font-weight:600}
+.pager{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:80px}
+.pager a{display:block;padding:20px 22px;border:1px solid var(--line);border-radius:14px;text-decoration:none;color:inherit}
+.pager a:hover{border-color:currentColor}
+.pager small{display:block;font-size:13px;color:var(--mute);margin-bottom:6px}
+.pager b{font-size:18px;letter-spacing:-.02em}
+.pager .nx{text-align:right;background:var(--red);border-color:var(--red);color:#fff}
+.pager .nx small{color:rgba(255,255,255,.85)}
+@media(max-width:560px){.pnav{gap:8px}.pnav .home{padding:6px 12px 6px 10px;font-size:13px}.pnav .tabs2 a{font-size:13px;padding:6px 9px}.pager{grid-template-columns:1fr}.pager .nx{order:-1}}
 </style>
 </head>
 <body>
@@ -51,7 +73,7 @@ body{word-break:keep-all;overflow-wrap:break-word}
 @media(max-width:600px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.nums div{padding-bottom:20px}}
 </style>
 <header class="top"><div class="in">
-<nav><a href="index.html">김지훈</a><a href="index.html#japan">일본사업</a><a href="index.html#korea">국내마케팅</a><a href="index.html#work">대표 작업</a><a href="index.html">← 포트폴리오</a></nav>
+<nav class="pnav" aria-label="페이지 이동"><a class="home" href="index.html">← 메인</a><div class="tabs2"><a href="japan.html">일본사업</a><a href="seeding.html">시딩</a><a href="resume.html" aria-current="page">이력서</a></div></nav>
 <div class="hero">
 <p class="k">RESUME</p>
 <h1>김지훈<span>KIM JIHOON</span></h1>
@@ -178,7 +200,7 @@ section+section{margin-top:clamp(48px,7vw,72px)}
 <div><h4>업무</h4><p><span>Google Sheets</span><span>Excel</span><span>Notion</span><span>Cafe24</span></p></div>
 </div>
 </section>
-
+<nav class="pager" aria-label="다음 페이지"><a href="index.html"><small>← 돌아가기</small><b>메인 포트폴리오</b></a><a class="nx" href="japan.html"><small>처음부터 다시 보기 →</small><b>일본사업 상세</b></a></nav>
 </main>
 </body>
 </html>

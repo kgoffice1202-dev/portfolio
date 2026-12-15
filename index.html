@@ -43,6 +43,9 @@ header .in{display:flex;align-items:center;height:60px;gap:28px}
 header nav{display:flex;gap:24px;overflow-x:auto}
 header nav a{font-size:14px;text-decoration:none;color:var(--mute);white-space:nowrap}
 header nav a:hover{color:var(--ink)}
+header nav{flex:1}header .pg{flex:none;font-size:14px;text-decoration:none;white-space:nowrap;color:#f3f3f1;border:1px solid #3a3a3a;border-radius:99px;padding:5px 12px;font-weight:600}
+.gohint{width:100%;font-size:13px;color:var(--mute);margin:2px 0 0}
+.jmore .more span{margin-left:6px}
 /* 첫 화면 */
 .hero{padding:clamp(56px,8vw,120px) 0 0}
 .hero .sub{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;margin-top:40px;font-size:18px;color:var(--mute)}
@@ -191,7 +194,7 @@ body{word-break:keep-all;overflow-wrap:break-word}
 
 <header><div class="in">
 <a class="logo" href="#top">김지훈</a>
-<nav><a href="#japan">일본사업</a><a href="#korea">국내</a><a href="#work">대표 작업</a><a href="#video">영상</a><a href="#image">이미지</a><a href="#system">제작 시스템</a><a href="#seeding">시딩</a><a href="#about">경력</a><a href="resume.html">이력서</a></nav>
+<nav><a href="#japan">일본사업</a><a href="#korea">국내</a><a href="#work">대표 작업</a><a href="#video">영상</a><a href="#image">이미지</a><a href="#system">제작 시스템</a><a href="#seeding">시딩</a><a href="#about">경력</a></nav><a class="pg" href="resume.html">이력서 →</a>
 </div></header>
 
 <div class="hero" id="top"><div class="in">
@@ -242,7 +245,7 @@ body{word-break:keep-all;overflow-wrap:break-word}
 <div><b>3단계</b><span>리드타임 기준 재고 알림</span></div>
 </div>
 <div class="jmore">
-<a class="more" href="japan.html">일본사업 더 자세히 보기 →</a>
+<a class="more" href="japan.html">일본사업 상세 페이지로<span>→</span></a><p class="gohint">TikTok Shop 운영 · 일하는 방식 · 직접 만든 시트 40개</p>
 </div>
 <div class="meta">
 <div><span>채널</span><p>Qoo10 Japan · Amazon Japan · TikTok Shop Japan · LINE Gift · Cafe24 자사몰 · 오프라인(@cosme·AEON 등)</p></div>
@@ -311,7 +314,7 @@ body{word-break:keep-all;overflow-wrap:break-word}
 <div><h3>유가 시딩 · 직접</h3><p>직접 섭외·단가 협상·가이드까지 맡은 유가 릴스</p><div class="strip"><button class="item" data-id="s04" data-t="유가 시딩 1"><img src="media/s04.jpg" alt="유가 시딩 1" loading="lazy"></button><button class="item" data-id="s05" data-t="유가 시딩 2"><img src="media/s05.jpg" alt="유가 시딩 2" loading="lazy"></button><button class="item" data-id="s06" data-t="유가 시딩 3"><img src="media/s06.jpg" alt="유가 시딩 3" loading="lazy"></button></div></div>
 <div><h3>광고로 재활용</h3><p>받은 영상을 광고용으로 다시 편집</p><div class="strip one"><button class="item" data-id="c06" data-t="유가 시딩 광고 재편집"><img src="media/c06.jpg" alt="유가 시딩 광고 재편집" loading="lazy"></button></div></div>
 </div>
-<div class="jmore" style="margin-top:40px"><a class="more" href="seeding.html">시딩 더 자세히 보기 →</a></div>
+<div class="jmore" style="margin-top:40px"><a class="more" href="seeding.html">시딩 상세 페이지로<span>→</span></a><p class="gohint">단계별 진행 방식 · 받은 영상과 광고 재편집</p></div>
 </div></section>
 
 <section id="about"><div class="in">

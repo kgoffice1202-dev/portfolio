@@ -221,16 +221,34 @@ header nav{scrollbar-width:none}header nav::-webkit-scrollbar{display:none}heade
 .figs[style]{grid-template-columns:repeat(var(--n),minmax(0,1fr))}@media(max-width:960px){.figs[style]{grid-template-columns:repeat(2,minmax(0,1fr))}.figs[style] div{border:0;padding-left:0}}
 .th4{grid-column:2/-1;margin:6px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.th4 img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top left;border-radius:4px;display:block;background:#151515;-webkit-user-drag:none}@media(max-width:560px){.th4{grid-template-columns:repeat(2,minmax(0,1fr))}}.bnote{font-size:13px;color:var(--mute);margin:-8px 0 20px}
 body{word-break:keep-all;overflow-wrap:break-word}
+/* 페이지 이동 */
+.pnav{display:flex;align-items:center;gap:12px;height:60px}
+.pnav .home{flex:none;display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:700;color:#f3f3f1;text-decoration:none;border:1px solid #3a3a3a;border-radius:99px;padding:7px 14px 7px 12px;margin-right:auto}
+.pnav .home:hover{border-color:#f3f3f1}
+.pnav .tabs2{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.pnav .tabs2::-webkit-scrollbar{display:none}
+.pnav .tabs2 a{flex:none;font-size:14px;color:#8d8d89;text-decoration:none;padding:7px 12px;border-radius:99px;font-weight:500}
+.pnav .tabs2 a:hover{color:#f3f3f1}
+.pnav .tabs2 a[aria-current]{color:#0a0a0a;background:#f3f3f1;font-weight:700}
+.crumb{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--mute);margin-bottom:40px}
+.crumb a{color:var(--mute);text-decoration:none;border-bottom:1px solid currentColor}
+.crumb a:hover{color:var(--ink)}
+.crumb b{color:var(--ink);font-weight:600}
+.pager{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:80px}
+.pager a{display:block;padding:20px 22px;border:1px solid var(--line);border-radius:14px;text-decoration:none;color:inherit}
+.pager a:hover{border-color:currentColor}
+.pager small{display:block;font-size:13px;color:var(--mute);margin-bottom:6px}
+.pager b{font-size:18px;letter-spacing:-.02em}
+.pager .nx{text-align:right;background:var(--red);border-color:var(--red);color:#fff}
+.pager .nx small{color:rgba(255,255,255,.85)}
+@media(max-width:560px){.pnav{gap:8px}.pnav .home{padding:6px 12px 6px 10px;font-size:13px}.pnav .tabs2 a{font-size:13px;padding:6px 9px}.pager{grid-template-columns:1fr}.pager .nx{order:-1}}
 </style>
 
 </head>
 <body>
-<header><div class="in">
-<a class="logo" href="index.html">김지훈</a>
-<nav><a href="index.html">포트폴리오</a><a href="index.html#seeding">시딩 요약</a><a href="japan.html">일본사업</a><a href="resume.html">이력서</a></nav>
-</div></header>
+<header><div class="in"><nav class="pnav" aria-label="페이지 이동"><a class="home" href="index.html">← 메인</a><div class="tabs2"><a href="japan.html">일본사업</a><a href="seeding.html" aria-current="page">시딩</a><a href="resume.html">이력서</a></div></nav></div></header>
 <section style="border-top:0"><div class="in">
-<a class="back" href="index.html#seeding">← 포트폴리오로 돌아가기</a>
+<nav class="crumb" aria-label="현재 위치"><a href="index.html#seeding">메인</a><span>›</span><b>시딩 상세</b></nav>
 <div class="label"><b>07</b><span>시딩 · 인플루언서 · 상세</span><span>2026.10 — 지금</span></div>
 <div class="head"><h2>찾고, 맡기고,<br><span class="red">광고로</span> 한 번 더.</h2><p>후보 발굴부터 협상, 가이드, 광고 재활용까지 처음부터 끝까지 맡았습니다.</p></div>
 <div class="figs" style="--n:1">
@@ -247,8 +265,9 @@ body{word-break:keep-all;overflow-wrap:break-word}
 
 <div class="blk"><div class="bh"><div><i>결과물</i><h3>받은 영상과 광고 재편집</h3></div><p>유가 시딩 대행사 3편, 직접 진행 3편, 광고 재편집 1편.</p></div>
 <div class="vids"><button class="shot" data-v="media/s01.mp4" data-t="유가 시딩 대행사 1"><img src="media/s01.jpg" alt="유가 시딩 대행사 1" loading="lazy"></button><button class="shot" data-v="media/s02.mp4" data-t="유가 시딩 대행사 2"><img src="media/s02.jpg" alt="유가 시딩 대행사 2" loading="lazy"></button><button class="shot" data-v="media/s03.mp4" data-t="유가 시딩 대행사 3"><img src="media/s03.jpg" alt="유가 시딩 대행사 3" loading="lazy"></button><button class="shot" data-v="media/s04.mp4" data-t="유가 시딩 1"><img src="media/s04.jpg" alt="유가 시딩 1" loading="lazy"></button><button class="shot" data-v="media/s05.mp4" data-t="유가 시딩 2"><img src="media/s05.jpg" alt="유가 시딩 2" loading="lazy"></button><button class="shot" data-v="media/s06.mp4" data-t="유가 시딩 3"><img src="media/s06.jpg" alt="유가 시딩 3" loading="lazy"></button><button class="shot" data-v="media/c06.mp4" data-t="유가 시딩 광고 재편집"><img src="media/c06.jpg" alt="유가 시딩 광고 재편집" loading="lazy"></button></div></div>
-</div></section>
-<footer><div class="in"><span>© 2026 김지훈</span><a href="index.html">포트폴리오</a></div></footer>
+</div><nav class="pager" aria-label="다음 페이지"><a href="index.html#seeding"><small>← 돌아가기</small><b>메인 · 시딩</b></a><a class="nx" href="resume.html"><small>다음 페이지 →</small><b>이력서</b></a></nav>
+</section>
+<footer><div class="in"><span>© 2026 김지훈</span><a href="index.html">← 메인으로</a></div></footer>
 <dialog class="lb" id="lb"><div id="lbb"></div></dialog>
 <script>
 const lb=document.getElementById('lb'),b=document.getElementById('lbb');
